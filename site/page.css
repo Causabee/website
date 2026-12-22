@@ -1,0 +1,30 @@
+/* Causabee's text pages (support, privacy, imprint), on top of home.css: one calm reading column in the Propolis look. */
+.legal { max-width: 760px; margin: 0 auto; padding: 72px 28px 110px; }
+.legal h1 { font: 400 clamp(44px, 6vw, 72px)/1.02 var(--serif); letter-spacing: -.02em; margin: 0; }
+.legal .dated { margin: 16px 0 44px; font-size: 18px; color: var(--ink-2); }
+.legal h2 { font: 400 clamp(26px, 3vw, 32px)/1.15 var(--serif); letter-spacing: -.01em; margin: 64px 0 14px; padding-top: 22px; border-top: 1px solid var(--line); }
+.legal h3 { font: 600 17px/1.35 var(--sans); margin: 30px 0 8px; }
+.legal p, .legal li { font-size: 17px; line-height: 1.6; }
+.legal p { margin: 0 0 14px; }
+.legal ul, .legal ol { margin: 0 0 16px; padding-left: 1.2em; }
+.legal li { margin: 0 0 10px; }
+.legal li::marker { color: var(--bee); }
+.legal a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.legal a:hover { color: var(--ink); }
+.legal strong { font-weight: 600; }
+.legal code { font: 14.5px/1.4 ui-monospace, "SF Mono", Menlo, monospace; background: var(--mark); border-radius: 6px; padding: 1px 6px; overflow-wrap: anywhere; }
+.legal .summary { background: var(--waits); border-radius: 28px; padding: 30px 32px 18px; margin: 0 0 28px; }
+.legal .summary h2 { margin: 0 0 16px; padding: 0; border: 0; }
+.legal .more { white-space: nowrap; }
+.legal h2[id], .legal h3[id] { scroll-margin-top: 90px; }
+@media (max-width: 900px) {
+  .legal { padding: 44px 18px 80px; }
+  .legal .summary { padding: 22px 20px 10px; border-radius: 22px; }
+  .legal h2 { margin-top: 48px; }
+}
+.legal .more { display: inline-flex; align-items: center; gap: 3px; }
+.legal .more svg { width: 14px; height: 14px; flex: none; }
+/* Long words and links stay inside a phone's width. */
+.legal { overflow-wrap: break-word; hyphens: auto; -webkit-hyphens: auto; }
+.legal code { overflow-wrap: anywhere; }
+.legal a.more { white-space: normal; }

@@ -4,29 +4,31 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Support – Causabee</title>
-<meta name="description" content="Answers on plans, purchases, iCloud and what goes to OpenAI. Write to support@causabee.app.">
-<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Answers on credits, purchases, iCloud and what goes to the AI. Write to support@causabee.app.">
+<meta name="theme-color" content="#F6F6F6">
 <link rel="canonical" href="https://causabee.app/support.html">
 <link rel="alternate" hreflang="en" href="https://causabee.app/support.html">
 <link rel="alternate" hreflang="de" href="https://causabee.app/de/support.html">
 <link rel="alternate" hreflang="x-default" href="https://causabee.app/support.html">
 <script src="lang.js?v=1"></script>
-<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preload" href="assets/fonts/SourceSerif4.woff2" as="font" type="font/woff2" crossorigin>
-<!-- ?v= is the start of styles.css's shasum: change it with the file, or browsers keep the old one for up to 10 minutes. -->
-<link rel="stylesheet" href="styles.css?v=18f91102">
+<link rel="stylesheet" href="home.css?v=3">
+<link rel="stylesheet" href="page.css?v=2">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="nav">
-  <div class="nav__inner">
-    <a class="brand" href="./"><img src="assets/icon.svg" alt="" width="28" height="28">Causabee</a>
-    <nav class="nav__links" aria-label="Main">
-      <a class="navlink" href="./#how">Overview</a>
-      <a class="navlink" href="./#privacy">Privacy</a>
+  <div class="wrap">
+    <a class="brand" href="./"><img src="assets/app-icon-64.png" alt="" width="30" height="30">Causabee</a>
+    <nav aria-label="Main">
+      <a href="./#values">How it helps</a>
+      <a href="./#private">Privacy</a>
+      <a href="./#price">Price</a>
+      <a class="nav__help" href="help.html">How to</a>
+      <a class="btn btn--ink" href="./#download">Download</a>
     </nav>
   </div>
 </header>
@@ -34,45 +36,48 @@
 <main id="main" class="legal">
   <h1>Support</h1>
   <p class="dated">Short answers first. Your question not here? Write to support at the end.</p>
+  <p><a class="more" href="help.html">How to: everything Causabee can do, step by step<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a></p>
 
   <h2 id="purchases">Purchases</h2>
-  <h3 id="restore">Pro doesn’t show on another device</h3>
-  <p>One purchase counts on all your devices, if each is signed in with the same Apple Account.</p>
-  <p>In Causabee, open Settings, then Plan and usage (on the Mac: Plan). Choose Restore Purchases. The same button is there when you change plan.</p>
-  <h3 id="cancel">Cancel a subscription</h3>
-  <p>You cancel in your Apple Account, not in Causabee. Apple shows the steps for iPhone, iPad and Mac.</p>
-  <p><a class="more" href="https://support.apple.com/en-us/118428">Cancel a subscription (Apple)<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a></p>
+  <h3 id="restore">Restore purchases</h3>
+  <p>Credits follow your Apple Account: a pack bought on one device shows on your other devices by itself. If they don’t show, check that each device is signed in with the same Apple Account, and that iCloud Keychain is on.</p>
+  <p>In Causabee, open Settings. Under your credits, choose Restore Purchases. It adds a pack you paid for that was not added yet.</p>
   <h3 id="refund">Get a refund</h3>
   <p>Apple decides on refunds, not Causabee. You ask Apple, on its page.</p>
   <p><a class="more" href="https://support.apple.com/en-us/118223">Request a refund (Apple)<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a></p>
 
-  <h2 id="plans">Plans and credits</h2>
-  <h3 id="plans-hold">What do Free, Plus and Pro hold?</h3>
-  <ul><li><strong>Free</strong> holds 3 open matters. A closed matter doesn’t count. Apple’s model on your device reads what comes in. Nothing of it leaves your device.</li><li><strong>Plus</strong> holds every matter. It reads the same way as Free.</li><li><strong>Pro</strong> holds every matter and 3,000 credits a month. A bigger AI reads what comes in, writes each matter’s brief and answers in the chat. Names are disguised first.</li></ul>
-  <p>You see the price in the App Store, in your own currency.</p>
+  <h2 id="plans">Credits</h2>
+  <h3 id="plans-hold">What does Causabee cost?</h3>
+  <p>The download costs nothing. What the AI does for you is counted in credits, and credits are bought in packs: a gift to start, then a pack when you like. No subscription, and as many matters as you like.</p>
+  <p>You see the price of a pack in the App Store, in your own currency.</p>
   <h3 id="credits">What is a credit?</h3>
-  <p>Pro’s work is counted in credits. After each piece of work, Causabee says how many credits it used. A top-up adds 1,000 credits, kept until you use them.</p>
-  <h3 id="start-top-up">What is the free top-up at the start?</h3>
-  <p>A new Causabee gets one top-up for free: 1,000 credits, once for each Apple Account. At its first start, the app asks Causabee’s server for it by itself, with Apple’s signed record of the download and a random id the app made. Nothing of a matter goes, and no name.</p>
+  <p>The AI’s work is counted in credits. After each piece of work, Causabee says how many credits it used. A pack is 2,500 credits, kept until you use them.</p>
+  <h3 id="gift">What is the starter pack?</h3>
+  <p>A new Causabee gets a starter pack of 1,250 credits as a gift, once for each Apple Account. At its first start, the app asks Causabee’s server for it by itself, with Apple’s signed record of the download and a random id the app made. Nothing of a matter goes, and no name. The <a href="privacy.html">privacy page</a> lists everything the app sends without your yes.</p>
+  <h3 id="used-up">What happens when the credits are used up?</h3>
+  <p>Nothing more goes to the AI. What comes in is kept and waits, whatever its source. After a new pack, the bee catches up.</p>
   <h3 id="signup">Do I need to sign up?</h3>
-  <p>No. Your plan and credits belong to your Apple Account and to a random id the app makes by itself. There is no sign-up and no name.</p>
+  <p>No. Your credits belong to your Apple Account and to a random id the app makes by itself. There is no sign-up and no name.</p>
 
   <h2 id="devices">Your matters on other devices</h2>
   <h3 id="icloud">Matters are missing on another device</h3>
   <p>Matters move between your devices through your own iCloud, not through Causabee’s server. Each device needs the same Apple Account.</p>
   <p>iCloud is on from the first start, on every device that is signed in to iCloud. A device that is not signed in shows a line that says so, and its matters stay on it until you sign in.</p>
-  <p>On the Mac, open Settings, under iCloud, to see whether it is On. If you switch it to Off, that takes effect when Causabee starts again. Off keeps every matter on the Mac and takes nothing out of iCloud. A line can also say that iCloud is waiting, because a copy of your matters needs more room first.</p>
-  <p>On the iPhone and iPad there is no switch in Causabee. Check that the device is signed in to iCloud, and that iCloud is allowed for Causabee in the device’s own Settings.</p>
+  <p>On the Mac, open Settings, under iCloud, to see whether it is On. A line can also say that iCloud is waiting, because a copy of your matters needs more room first.</p>
+  <p>There is no switch in Causabee, on any device: sync runs in your own private iCloud on every device. Check that the device is signed in to iCloud, and on the iPhone and iPad that iCloud is allowed for Causabee in the device’s own Settings.</p>
   <h3 id="mail-account">Do I need a mail account?</h3>
   <p>No. A mail account is optional. Mail is one source among others: screenshots, photos, files and scans, notes, the chat, and tasks and dates added by hand work without any account.</p>
 
-  <h2 id="openai">What goes to OpenAI</h2>
-  <h3 id="sent">What goes to OpenAI, and what never does?</h3>
-  <p>Only with Pro, or a top-up. Then what comes in goes to OpenAI as text, through Causabee’s own server, whatever its source.</p>
-  <p>Before it goes, names, addresses and numbers are replaced on your device first. About <span class="recall" data-date="2026-11-17" data-of="122">98 %</span> of them are found. A check holds back a text that still has a name Causabee knows.</p>
-  <p>Causabee’s server passes the request on and sends the answer back. It keeps no text, only how much each request used.</p>
-  <p>Pictures and files themselves are never sent. Their text is read on your device.</p>
-  <p>Without Pro, Apple’s model on your device does the reading. Nothing of what comes in leaves your device.</p>
+  <h2 id="ai">What goes to the AI</h2>
+  <h3 id="sent">What goes to the AI, and what never does?</h3>
+  <p>Only after your yes. Then what comes in goes to Mistral AI, a French company, through Causabee’s own server, whatever its source. The AI runs in Europe.</p>
+  <p>Before it goes, your device takes out bank accounts, health insurance, social security and tax numbers, birth dates next to a word like “born”, phone numbers, e-mail addresses and passwords, and the names you hide. A last check holds back a text that still has one of them. Other names go as written. What is written by hand in a picture can slip through.</p>
+  <p>Causabee’s server passes the request on and sends the answer back. It keeps no text, only how much each request used. Mistral keeps it for up to 30 days to check for misuse, and never uses it for training.</p>
+  <p>In a picture, these places are blacked out.</p>
+  <h3 id="web">Does Causabee search the web?</h3>
+  <p>Only for a question from you, and only once you have allowed it. Then a few search words go to Staan, a search service in France, never your matter. You take it back in Settings, under “Web search”.</p>
+  <h3 id="without-yes">And without my yes?</h3>
+  <p>Without your yes, no AI reads what comes in. It is kept on your devices and waits.</p>
   <p><a class="more" href="privacy.html">The whole story: the privacy policy<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a></p>
 
   <h2 id="delete">Your account and data</h2>
@@ -83,8 +88,8 @@
   <p>Everything else stays in your private iCloud: the texts that came in, and what you said. What Causabee found in them is in the export: tasks, dates, people, details, notes, links and the history. The export goes into the matter’s folder too.</p>
   <h3 id="delete-account">How do I delete my account and my data?</h3>
   <p>What is on your own devices and in your iCloud, you delete yourself. <a href="privacy.html">The privacy policy</a> says where, under “Your choices”.</p>
-  <p>The server makes an account when you get the free top-up, or buy Pro or a top-up. Support can remove it. <a href="mailto:support@causabee.app">Write to support</a> to ask. Support tells you what it needs to find it.</p>
-  <p>What the server keeps is a record of use and purchases: when, which model, how many tokens, what it cost. No text and no name. Part of it stays as long as the law requires the developer to keep accounts. The whole list is in the <a href="privacy.html">privacy policy</a>, under “Causabee Pro and its server”.</p>
+  <p>The server makes an account when you get the credits at the start, or buy a pack. Support can remove it. <a href="mailto:support@causabee.app">Write to support</a> to ask. Support tells you what it needs to find it.</p>
+  <p>What the server keeps is a record of use and purchases: when, which model, how many tokens, what it cost. No text and no name. Part of it stays as long as the law requires the developer to keep accounts. The whole list is in the <a href="privacy.html">privacy policy</a>, under “Causabee’s server”.</p>
 
   <h2 id="write">Write to support</h2>
   <p>Say what you did, what you expected and what happened. Add the device (Mac, iPhone or iPad) and the version of Causabee.</p>
@@ -93,18 +98,21 @@
   <p class="fine">Opens a message to support@causabee.app.</p>
 </main>
 
-<footer class="wrap footer">
-  <span>© 2026 Causabee</span>
-  <nav aria-label="Footer">
-    <a href="privacy.html">Privacy</a>
-    <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of use</a>
-    <a href="support.html">Support</a>
-    <a href="imprint.html">Imprint</a>
-  </nav>
-  <nav class="langswitch" aria-label="Language">
-    <a href="de/support.html" lang="de">Deutsch</a>
-    <a href="support.html" lang="en" aria-current="page">English</a>
-  </nav>
+<footer class="footer">
+  <div class="wrap">
+    <span>© 2026 Causabee</span>
+    <nav aria-label="Footer">
+      <a href="help.html">How to</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of use</a>
+      <a href="support.html">Support</a>
+      <a href="imprint.html">Imprint</a>
+    </nav>
+    <nav class="langswitch" aria-label="Language">
+      <a href="de/support.html" lang="de">Deutsch</a>
+      <a href="support.html" lang="en" aria-current="page">English</a>
+    </nav>
+  </div>
 </footer>
 </body>
 </html>

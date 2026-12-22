@@ -3,400 +3,403 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Causabee for iPhone, iPad and Mac – Be organized. Be private.</title>
-<meta name="description" content="Causabee turns the mail, letters and chats of a matter — a parent’s care, an insurance claim, a move — into what comes next, who’s on it, and what you’re still waiting for. Private by design. Free.">
-<meta name="theme-color" content="#ffffff">
+<title>Causabee for iPhone, iPad and Mac – Hand it over.</title>
+<meta name="description" content="A parent’s care, a claim, a move. Hand Causabee the letters, screenshots, photos, files and mail of a matter, or just say what happened: it keeps what matters, and tells you the one thing that wants you today.">
+<meta name="theme-color" content="#F6F6F6">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Causabee for iPhone, iPad and Mac">
-<meta property="og:description" content="Be organized. Be private. Mum’s care, an insurance claim, a move: what comes next, who’s on it, and what you’re still waiting for.">
-<meta property="og:image" content="https://causabee.app/assets/og.png?v=3">
+<meta property="og:description" content="Hand it over. The bee keeps what matters.">
+<meta property="og:image" content="https://causabee.app/assets/og.png?v=4">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Causabee for iPhone, iPad and Mac: Be organized. Be private. The Mac overview of matters and a matter on iPhone.">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://causabee.app/">
 <link rel="alternate" hreflang="en" href="https://causabee.app/">
 <link rel="alternate" hreflang="de" href="https://causabee.app/de/">
 <link rel="alternate" hreflang="x-default" href="https://causabee.app/">
 <script src="lang.js?v=1"></script>
-<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preload" href="assets/fonts/SourceSerif4.woff2" as="font" type="font/woff2" crossorigin>
-<!-- ?v= is the start of styles.css's shasum: change it with the file, or browsers keep the old one for up to 10 minutes. -->
-<link rel="stylesheet" href="styles.css?v=18f91102">
+<link rel="stylesheet" href="home.css?v=3">
 </head>
 <body>
+<!-- The bee, as Propolis draws it (brand/bee.svg): stripes in the colour it is given, wings half see-through. -->
+<svg class="sr" aria-hidden="true"><symbol id="bee" viewBox="94.4 139.3 323.1 237.2"><path class="wing" d="M139.00,242.27 C134.83,242.69 130.75,242.79 126.75,242.00 C122.75,241.21 118.62,239.50 115.00,237.55 C111.38,235.60 107.79,232.97 105.00,230.30 C102.21,227.63 100.01,224.77 98.25,221.51 C96.49,218.25 95.10,214.34 94.46,210.75 C93.82,207.16 93.99,203.42 94.43,200.00 C94.87,196.58 95.61,193.62 97.09,190.25 C98.57,186.88 99.94,183.62 103.30,179.75 C106.66,175.88 111.05,170.92 117.25,167.00 C123.45,163.08 128.29,160.19 140.50,156.21 C152.71,152.23 178.79,145.91 190.50,143.09 C202.21,140.27 206.26,139.68 210.75,139.29 C215.24,138.90 215.95,139.42 217.42,140.75 C218.89,142.08 220.54,142.92 219.59,147.25 C218.64,151.58 214.98,159.58 211.71,166.75 C208.44,173.92 204.14,182.96 199.99,190.25 C195.84,197.54 191.25,204.59 186.83,210.50 C182.42,216.41 177.60,221.72 173.50,225.71 C169.40,229.70 165.88,232.15 162.25,234.45 C158.62,236.75 155.62,238.21 151.75,239.51 C147.88,240.81 143.17,241.86 139.00,242.27 Z"/><path class="wing" d="M373.00,242.27 C377.17,242.69 381.25,242.79 385.25,242.00 C389.25,241.21 393.38,239.50 397.00,237.55 C400.62,235.60 404.21,232.97 407.00,230.30 C409.79,227.63 411.99,224.77 413.75,221.51 C415.51,218.25 416.90,214.34 417.54,210.75 C418.18,207.16 418.01,203.42 417.57,200.00 C417.13,196.58 416.39,193.62 414.91,190.25 C413.43,186.88 412.06,183.62 408.70,179.75 C405.34,175.88 400.95,170.92 394.75,167.00 C388.55,163.08 383.71,160.19 371.50,156.21 C359.29,152.23 333.21,145.91 321.50,143.09 C309.79,140.27 305.74,139.68 301.25,139.29 C296.76,138.90 296.05,139.42 294.58,140.75 C293.11,142.08 291.46,142.92 292.41,147.25 C293.36,151.58 297.02,159.58 300.29,166.75 C303.56,173.92 307.86,182.96 312.01,190.25 C316.16,197.54 320.75,204.59 325.17,210.50 C329.58,216.41 334.40,221.72 338.50,225.71 C342.60,229.70 346.12,232.15 349.75,234.45 C353.38,236.75 356.38,238.21 360.25,239.51 C364.12,240.81 368.83,241.86 373.00,242.27 Z"/><path d="M228.2,159.2 C228.2,142.71 244.84,139.8 256.0,139.8 C267.16,139.8 283.8,142.71 283.8,159.2 Z"/><path d="M224.2,169.8 L287.8,169.8 Q291.8,169.8 294.0,173.8 L301.7,187.8 Q303.9,191.8 299.9,191.8 L212.1,191.8 Q208.1,191.8 210.29999999999998,187.8 L218.0,173.8 Q220.2,169.8 224.2,169.8 Z"/><path d="M201.7,203.0 L310.3,203.0 Q314.3,203.0 316.1142857142857,207.0 L325.1857142857143,227.0 Q327.0,231.0 323.0,231.0 L189.0,231.0 Q185.0,231.0 186.81428571428572,227.0 L195.88571428571427,207.0 Q197.7,203.0 201.7,203.0 Z"/><path d="M185.2,240.5 L326.8,240.5 Q330.8,240.5 330.85818181818183,244.5 L331.14181818181817,264.0 Q331.2,268.0 327.2,268.0 L184.8,268.0 Q180.8,268.0 180.85818181818183,264.0 L181.14181818181817,244.5 Q181.2,240.5 185.2,240.5 Z"/><path d="M188.5,278.8 L323.5,278.8 Q327.5,278.8 325.97773279352225,282.8 L319.6222672064778,299.5 Q318.1,303.5 314.1,303.5 L197.9,303.5 Q193.9,303.5 192.37773279352228,299.5 L186.02226720647772,282.8 Q184.5,278.8 188.5,278.8 Z"/><path d="M204.9,314.8 L307.1,314.8 Q311.1,314.8 308.65555555555557,318.8 L298.14444444444445,336.0 Q295.7,340.0 291.7,340.0 L220.3,340.0 Q216.3,340.0 213.85555555555555,336.0 L203.34444444444446,318.8 Q200.9,314.8 204.9,314.8 Z"/><path d="M223.4,349.2 L288.6,349.2 C288.6,364.215 266.92,376.5 256.0,376.5 C245.08,376.5 223.4,364.215 223.4,349.2 Z"/></symbol></svg>
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="nav">
-  <div class="nav__inner">
-    <a class="brand" href="#top"><img src="assets/icon.svg" alt="" width="28" height="28">Causabee</a>
-    <nav class="nav__links" aria-label="Main">
-      <a class="navlink" href="#how">Overview</a>
-      <a class="navlink" href="#privacy">Privacy</a>
-      <a class="button button--small" href="#download">Download</a>
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="assets/app-icon-64.png" alt="" width="30" height="30">Causabee</a>
+    <nav aria-label="Main">
+      <a href="#values">How it helps</a>
+      <a href="#private">Privacy</a>
+      <a href="#price">Price</a>
+      <a class="nav__help" href="help.html">How to</a>
+      <a class="btn btn--ink" href="#download">Download</a>
     </nav>
   </div>
 </header>
 
 <main id="main">
 
-  <!-- Hero -->
-  <section id="top" class="wrap hero center">
-    <div class="hero__top">
-      <svg class="app-icon hero-icon" viewBox="0 0 1024 1024" width="112" height="112" role="img" aria-label="The Causabee app icon: a bee in black stripes on yellow"><defs><linearGradient id="icon-honey" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE14D"/><stop offset="1" stop-color="#FFC700"/></linearGradient></defs><rect width="1024" height="1024" rx="230" fill="url(#icon-honey)"/><svg x="112" y="243.1" width="800" height="477.8" viewBox="0 0 4201 2509" overflow="visible"><path class="wl" d="M840.879 830.165C919.099 742.266 1064.5 797.594 1064.5 915.257V1953.13C1064.83 1960.84 1065 1968.59 1065 1976.37C1065 1984.16 1064.83 1991.9 1064.5 1999.61V2052.87L1059.83 2050.87C1023.6 2309.69 801.309 2508.87 532.5 2508.87C238.408 2508.87 0 2270.46 0 1976.37C0 1829.33 59.598 1696.21 155.956 1599.85L840.879 830.165Z"/><path class="wr" d="M3360.12 830.165C3281.9 742.267 3136.5 797.594 3136.5 915.257V1953.13C3136.17 1960.84 3136 1968.59 3136 1976.37C3136 1984.16 3136.17 1991.9 3136.5 1999.61V2052.87L3141.17 2050.87C3177.4 2309.69 3399.69 2508.87 3668.5 2508.87C3962.59 2508.87 4201 2270.46 4201 1976.37C4201 1829.33 4141.4 1696.21 4045.04 1599.85L3360.12 830.165Z"/><rect class="bar" style="--i:0" x="1525" y="0" width="1151" height="264" rx="112"/><rect class="bar" style="--i:1" x="1241" y="436" width="1719" height="264" rx="112"/><rect class="bar" style="--i:2" x="1241" y="872" width="1719" height="264" rx="112"/><rect class="bar" style="--i:3" x="1436" y="1308" width="1329" height="264" rx="112"/><rect class="bar" style="--i:4" x="1729.5" y="1744" width="742" height="264" rx="112"/><rect class="bar" style="--i:5" x="1925.5" y="2180" width="350" height="264" rx="112"/></svg></svg>
-      <div class="hero__text">
-        <p class="eyebrow"><span class="pill">New</span><span>Causabee for iPhone, iPad and Mac</span></p>
-        <h1 class="display">Be organized.<br>Be private.</h1>
-        <p class="lead">Mum’s care — the doctor, the insurer, the care service, your sister. Causabee turns the mail, letters and chats into one clear matter: what comes next, who’s on it, and what you’re still waiting for. What comes in stays on your devices and in your own iCloud. The AI is sent a disguise: names, addresses and numbers replaced first.</p>
-      </div>
-      <div class="hero__actions">
+  <!-- 1 · Hand it over -->
+  <section id="top" class="hero">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow"><span class="dot"></span>Causabee for iPhone, iPad and Mac</span>
+        <h1 class="display">Hand it over.<br><em>The bee keeps what matters.</em></h1>
+        <p class="lead">A parent’s care, a claim, a move. Letters, screenshots of chats, photos, files, what you say, mail: Causabee puts each where it belongs, says in two sentences what changed, and tells you the one thing that wants you today.</p>
         <div class="cta">
-          <a class="store-badge" href="https://apps.apple.com/de/app/causabee/id6818618591"><img src="assets/app-store-badge.svg" alt="Download on the App Store" width="150" height="50"></a>
-          <a class="more" href="#organized">See how it works<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+          <a class="store" href="https://apps.apple.com/de/app/causabee/id6818618591"><img src="assets/app-store-badge.svg" alt="Download on the App Store" width="162" height="54"></a>
         </div>
-        <p class="fine">In the App Store for iPhone, iPad and Mac · Free · Requires macOS Sequoia 15 or later; without Pro, Apple’s model needs macOS 26</p>
-        <a class="teaser" href="#privacy">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#7F5E00" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>
-          <span>What comes in stays on your devices and in your own iCloud. The AI is sent a disguise. <span class="teaser__more">Learn more ›</span></span>
-        </a>
+        <p class="fine">A gift of 1,250 credits · Then packs of 2,500 · No subscription</p>
       </div>
-    </div>
-    <div class="shot live live--hero">
-      <img src="assets/img/overview-2880.webp?v=27" srcset="assets/img/overview-1440.webp?v=27 1440w, assets/img/overview-2880.webp?v=27 2880w" sizes="(min-width: 1216px) 1120px, calc(100vw - 48px)" width="2880" height="1800" fetchpriority="high" alt="The overview on the Mac: the week, two tasks overdue, and the latest updates with what each matter brought">
-      
-    </div>
-  </section>
 
-  <!-- Tiles -->
-  <section id="organized" class="section band-grey">
-    <div class="wrap stack center">
-      <div class="head">
-        <h2 class="title title--xl">Be organized.</h2>
-        <p class="sub">Tasks, dates, files and people, pulled from what comes in — mail, documents, photos, screenshots, notes — and put where they belong.</p>
-      </div>
-      <div class="tiles">
-        <article class="tile">
-          <div class="tile__text">
-            <h3>Who does what, and by when.</h3>
-            <p>Tasks are yours, shared, or someone else’s you’re waiting for — and what you wait for stands apart from what you do. New information brings only the few that matter, and what you mark Not Needed doesn’t come back.</p>
-          </div>
-          <div class="tile__img live live--tasks"><img src="assets/img/tasks.webp?v=27" width="1440" height="840" loading="lazy" alt="A matter’s plan: what waits for others, a task that can only start after another, and the tasks done"></div>
-        </article>
-        <article class="tile">
-          <div class="tile__text">
-            <h3>Calendar and Reminders, in step.</h3>
-            <p>Add a date or a task with one click. Each date shows when it starts and how long it lasts. Change it in either place, and the other follows — on every device. What you set stays set.</p>
-          </div>
-          <div class="tile__img live live--cal"><img src="assets/img/calendar.webp?v=27" width="1440" height="840" loading="lazy" alt="Dates on the plan, each on its day with its time and place, and the mail it came from"></div>
-        </article>
-        <article class="tile">
-          <div class="tile__text">
-            <h3>Files, links and people.</h3>
-            <p>Attachments, shared documents and everyone involved, each with their role.</p>
-          </div>
-          <div class="tile__img live live--files"><img src="assets/img/files.webp?v=27" width="1440" height="840" loading="lazy" alt="A matter’s files as cards, each with its day and the mail it came with"></div>
-        </article>
-        <article class="tile">
-          <div class="tile__text">
-            <h3>Every fact has a source.</h3>
-            <p>Each task and date links back to where it came from — a mail, a file, a photo, a note. Check anything in one click.</p>
-          </div>
-          <div class="tile__img live live--src"><img src="assets/img/sources.webp?v=27" width="1440" height="840" loading="lazy" alt="A matter’s mail as cards: who wrote, what it says, the file it brought and its day"></div>
-        </article>
-      </div>
-      <div class="cols cols--4">
-        <div class="point">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 7.5 8.5 6 8.5-6"/></svg>
-          <h3>Get new mail</h3>
-          <p>Label a mail “Causabee” in Gmail or iCloud. It’s sorted in on the next fetch.</p>
+      <div class="handover" aria-label="Something comes in, the bee takes it, and its matter says what changed">
+        <div class="ho-in">
+          <div class="chip"><img src="assets/paper/phone.webp" alt=""><div><span class="k">Screenshot · chat</span>Linus: “I’ll take Mum to physio on Thursdays from now on.”</div></div>
+          <div class="chip"><img src="assets/paper/camera.webp" alt=""><div><span class="k">Photo · sticker</span>Next inspection: 01/2027</div></div>
+          <div class="chip"><img src="assets/paper/mic.webp" alt=""><div><span class="k">Said</span><span class="wave"><i style="height:6px"></i><i style="height:12px"></i><i style="height:8px"></i><i style="height:14px"></i><i style="height:5px"></i><i style="height:10px"></i></span>“The movers come on the 14th, not the 12th.”</div></div>
         </div>
-        <div class="point">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/><path d="M12 3v11"/><path d="m8 10 4 4 4-4"/></svg>
-          <h3>Drop anything in</h3>
-          <p>Drag in a mail, a PDF or a screenshot. Causabee finds the matter it belongs to.</p>
+        <div class="ho-bee">
+          <span class="rail"></span>
+          <div class="beebtn"><svg aria-hidden="true"><use href="#bee"/></svg></div>
         </div>
-        <div class="point">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7.5A2.5 2.5 0 0 1 5.5 5H9l2 2h7.5A2.5 2.5 0 0 1 21 9.5v7a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 16.5z"/></svg>
-          <h3>A folder for each matter</h3>
-          <p>Its files, with names you can read, in iCloud Drive or a folder you choose.</p>
-        </div>
-        <div class="point">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.4 2.6 3.7 5.6 3.7 9s-1.3 6.4-3.7 9c-2.4-2.6-3.7-5.6-3.7-9S9.6 5.6 12 3z"/></svg>
-          <h3>In your language</h3>
-          <p>A matter keeps the language it was written in. Nothing is translated.</p>
+        <div class="ho-out">
+          <div class="card matter">
+            <div class="matterhead"><img class="paper" src="assets/paper/heart.webp" alt=""><div><b>Care for Mum</b><span class="small">after her fall</span></div></div>
+            <div class="said"><div class="who">What changed</div>Physio is on Thursdays now, and Linus takes her. I moved Thursday’s step to him.</div>
+            <div class="undo"><span class="src">Screenshot of a chat</span><span class="pill pill--quiet">↺ Undo</span></div>
+          </div>
+          <div class="card matter">
+            <div class="matterhead"><img class="paper" src="assets/paper/car.webp" alt=""><div><b>The car</b><span class="small">inspection and insurance</span></div></div>
+            <div class="said"><div class="who">What changed</div>The inspection is due in January. I added a step to book the garage in December.</div>
+            <div class="undo"><span class="src">Photo of the sticker</span><span class="pill pill--quiet">↺ Undo</span></div>
+          </div>
+          <div class="card matter">
+            <div class="matterhead"><img class="paper" src="assets/paper/house.webp" alt=""><div><b>Moving to Linden Street</b><span class="small">flat, movers, address change</span></div></div>
+            <div class="said"><div class="who">What changed</div>The movers come on 14 March. I moved the day and the parking permit step with it.</div>
+            <div class="undo"><span class="src">You said</span><span class="pill pill--quiet">↺ Undo</span></div>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Privacy -->
-  <section id="privacy" class="section band-night">
-    <div class="wrap stack center">
-      <div class="head">
-        <svg class="lock" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#FFDB0D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>
-        <h2 class="title title--xl">Be private.</h2>
-        <p class="lead">Health, money, family: the more personal the matter, the more it matters what the AI is sent. What comes in stays on your devices and in your own iCloud — the AI is sent a disguise, and a check runs before every send.</p>
-      </div>
-      <figure class="disguise" style="margin: 0;">
-        <div class="disguise__side">
-          <span class="disguise__label">On your Mac</span>
-          <p><span class="name">Dr. Brandt</span> has the bath seat prescription for <span class="name">Helga</span>. The medical service visits her flat on 6 October at 10:00.</p>
-        </div>
-        <div class="disguise__bee" aria-hidden="true">
-          <svg class="bee-work" viewBox="-80 -300 4361 2900"><g class="whole"><path class="wl" d="M840.879 830.165C919.099 742.266 1064.5 797.594 1064.5 915.257V1953.13C1064.83 1960.84 1065 1968.59 1065 1976.37C1065 1984.16 1064.83 1991.9 1064.5 1999.61V2052.87L1059.83 2050.87C1023.6 2309.69 801.309 2508.87 532.5 2508.87C238.408 2508.87 0 2270.46 0 1976.37C0 1829.33 59.598 1696.21 155.956 1599.85L840.879 830.165Z"/><path class="wr" d="M3360.12 830.165C3281.9 742.267 3136.5 797.594 3136.5 915.257V1953.13C3136.17 1960.84 3136 1968.59 3136 1976.37C3136 1984.16 3136.17 1991.9 3136.5 1999.61V2052.87L3141.17 2050.87C3177.4 2309.69 3399.69 2508.87 3668.5 2508.87C3962.59 2508.87 4201 2270.46 4201 1976.37C4201 1829.33 4141.4 1696.21 4045.04 1599.85L3360.12 830.165Z"/><rect class="bar" style="--i:0" x="1525" y="0" width="1151" height="264" rx="112"/><rect class="bar" style="--i:1" x="1241" y="436" width="1719" height="264" rx="112"/><rect class="bar" style="--i:2" x="1241" y="872" width="1719" height="264" rx="112"/><rect class="bar" style="--i:3" x="1436" y="1308" width="1329" height="264" rx="112"/><rect class="bar" style="--i:4" x="1729.5" y="1744" width="742" height="264" rx="112"/><rect class="bar" style="--i:5" x="1925.5" y="2180" width="350" height="264" rx="112"/></g></svg>
-        </div>
-        <div class="disguise__side">
-          <span class="disguise__label">What the AI sees</span>
-          <p><span class="tag">[Person A]</span> has the bath seat prescription for <span class="tag">[Person B]</span>. The medical service visits her flat on 6 October at 10:00.</p>
-        </div>
-      </figure>
-      <div class="cols cols--3">
-        <div class="point">
-          <svg viewBox="0 0 24 24" fill="none" stroke="#FFDB0D" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="11" rx="1.8"/><path d="M2 19.5h20"/></svg>
-          <h3>Stays with you</h3>
-          <p>Everything is kept on your Mac. If you like, it syncs through your own private iCloud, the full texts end-to-end encrypted.</p>
-        </div>
-        <div class="point">
-          <svg viewBox="0 0 24 24" fill="none" stroke="#FFDB0D" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6z"/><path d="m9 12 2 2 4-4"/></svg>
-          <h3>Disguised before it leaves</h3>
-          <p>Names, addresses and numbers are replaced first, and a check runs before every send. Not every one is found: <span class="recall" data-date="2026-11-17" data-of="122">98 %</span> on our test set (17 November 2026). What a text is about — an illness, an amount, a date — is sent as it is. Only a big company you mark as public keeps its name. A web lookup sends one general question, on your tap.</p>
-        </div>
-        <div class="point">
-          <svg viewBox="0 0 24 24" fill="none" stroke="#FFDB0D" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="15.5" r="4"/><path d="M11 12.5 20 3.5"/><path d="m16.5 7 2.5 2.5"/><path d="m14 9.5 2 2"/></svg>
-          <h3>OpenAI, only with Pro</h3>
-          <p>With Causabee Pro, OpenAI’s GPT-6.1 Sol reads what comes in and answers you in the chat; GPT-6.1 Terra writes each item’s digest and each matter’s brief — chosen only after it did its job as well as Sol. GPT-6 Luna, a small model, sets right what you dictate: the words as text, never the sound, pseudonymised first, chosen after a test on spoken lines. Without Pro, Apple’s model sorts what comes in on macOS 26, and nothing leaves your Mac. On macOS 15, Causabee sorts by thread and sender.</p>
-        </div>
-      </div>
-      <div class="proof">
-        <a class="more" href="privacy.html">Read the privacy policy<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
-      </div>
+  <section class="sources" aria-label="What Causabee takes in">
+    <div class="wrap">
+      <ul>
+        <li><a href="help.html#screenshot"><img src="assets/paper/phone.webp" alt="">Screenshots</a></li>
+        <li><a href="help.html#photo"><img src="assets/paper/camera.webp" alt="">Photos</a></li>
+        <li><a href="help.html#scan"><img src="assets/paper/contract.webp" alt="">Letters and scans</a></li>
+        <li><a href="help.html#file"><img src="assets/paper/folder.webp" alt="">Files</a></li>
+        <li><a href="help.html#said"><img src="assets/paper/mic.webp" alt="">What you say</a></li>
+        <li><a href="help.html#note"><img src="assets/paper/bubble.webp" alt="">Notes</a></li>
+        <li><a href="help.html#step"><img src="assets/paper/calendar.webp" alt="">Dates you add</a></li>
+        <li><a href="help.html#mail"><img src="assets/paper/envelope.webp" alt="">Mail</a></li>
+      </ul>
+      <p>Everything that comes in counts the same. No sorting, no folders, no forms. <a class="more" href="help.html">How to, step by step<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a></p>
     </div>
   </section>
 
-  <!-- Other matters -->
-  <section id="matters" class="section band-grey">
-    <div class="wrap matters">
-      <!-- The film "The table": Causabee in one minute, in English and German (film/the-table) -->
+  <!-- 1b · The film "The table", draft 9, true for 2.0: one week, in one minute (film/the-table; made by scripts/film/table) -->
+  <section class="filmband" aria-label="Causabee in one minute">
+    <div class="wrap">
       <figure class="film">
-        <div class="film__frame"><video class="film__video" controls playsinline preload="none" poster="film/the-table/poster.jpg?v=1" src="film/the-table/the-table-en-720p.mp4?v=1" aria-label="Causabee in one minute: one week of Mum’s care, as it comes in from every source, sorted into matters, with names and sensitive details disguised before any AI sees them">
-        </video></div>
+        <div class="film__frame"><video class="film__video" controls playsinline preload="none" poster="film/the-table/poster-en.jpg?v=3" src="film/the-table/the-table-en-720p.mp4?v=4" aria-label="Causabee in one minute: one week of Mum’s care. Everything that comes in, from every source, is handed to the bee, and only that is read. Each matter says what changed and its one next step. Numbers, and the names you hide, are taken out before any AI reads a word."></video></div>
         <!-- A plain src, not <source media>, and no <track>: with either, Safari on a real iPhone never started the film. Wide screens get the 1080p film. -->
-        <script>if (matchMedia('(min-width: 901px)').matches) document.querySelector('.film__video').src = 'film/the-table/the-table-en-1080p.mp4?v=1';</script>
+        <script>if (matchMedia('(min-width: 901px)').matches) document.querySelector('.film__video').src = 'film/the-table/the-table-en-1080p.mp4?v=4';</script>
         <figcaption>Causabee in one minute · with sound</figcaption>
       </figure>
-      <div class="matters__text">
-        <h2 class="title">What Causabee<br class="br-wide"> does for you.</h2>
-        <div class="uses uses--plain">
-          <div class="use"><h3>Ask, and get an answer with sources</h3><p>About one matter or all of them. Say what should change — a time, a place, where something belongs — and it changes, with Undo. A reply it drafts takes the other side’s tone and language.</p></div>
-          <div class="use"><h3>A brief that keeps up</h3><p>Causabee keeps what it understands of each matter, proposes what belongs on your list, and tells you what new information changes — with a dot, and a notification if you like.</p></div>
-          <div class="use"><h3>Say it instead of typing it</h3><p>Speak a question or a thought. It is written down on your device and set right — the “ehm” gone, your words kept. With Pro, the words go on as text, pseudonymised, to be set right; without, Apple Intelligence does it on your device. No sound leaves it.</p></div>
-          <div class="use"><h3>Everything comes in</h3><p>Mail, PDFs, scanned letters, photos of paper, screenshots of chats — and the mail you write from Causabee. It finds the matter each belongs to.</p></div>
-        </div>
-        <p class="sub">For care, claims, moves, taxes — and whatever else won’t wait.</p>
-      </div>
     </div>
   </section>
 
-  <!-- iPhone — in the App Store since 23 Nov 2026; how to get it is in #download, the one place for every device -->
-  <section id="iphone" class="section">
-    <div class="wrap stack center">
-      <div class="head">
-        <span class="pill">In the App Store</span>
-        <h2 class="title">Causabee on<br class="br-narrow"> iPhone and iPad.</h2>
-        <p class="sub">The same matters, on your iPhone and your iPad. They sync privately through your own iCloud, so there’s nothing new to set up. New mail is looked for in the background and told as a notification — and a mail sorted on one device isn’t read again on the other.</p>
-        <p><a class="more" href="#download">See how to get it<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a></p>
+  <!-- 2 · Your day, in one look -->
+  <section id="values" class="value">
+    <div class="wrap">
+      <div class="words">
+        <span class="kicker">Every morning</span>
+        <h2 class="h2">Your day,<br><em>in one look.</em></h2>
+        <p class="lead">A short paper of your own: the one thing that wants you today, what changed since yesterday and where it came from, and the days ahead. The rest, Causabee follows.</p>
+        <p class="moment">The brief waits until you open it: with the sun at the top, on the Mac with “Today”.</p>
       </div>
-      <div class="phones">
-        <div class="phones__item">
-          <div class="phone"><img src="assets/img/iphone-overview.webp?v=27" width="804" height="1748" loading="lazy" alt="The overview on iPhone: three new mails sorted into three matters, with one new task and two dates, and below them the mail no matter was found for"></div>
-          <div class="point">
-            <h3>The overview</h3>
-            <p>The week across all your matters, what’s overdue today, and what came last in each one.</p>
+      <div class="stage stage--sand">
+        <div class="card paperpage">
+          <div class="mast">
+            <div class="day">Tuesday, 15 December</div>
+            <h3>One thing wants you today. <em>Causabee follows the rest.</em></h3>
           </div>
-        </div>
-        <div class="phones__item">
-          <div class="phone"><img src="assets/img/iphone-matter.webp?v=27" width="804" height="1748" loading="lazy" alt="Mum’s matter on iPhone: what is new on top, with a suggested task to take or turn down, then the next step; the bee in its corner"></div>
-          <div class="point">
-            <h3>A matter</h3>
-            <p>What is new is on top — take a suggestion with one tap, or turn it down. Then the next step, and one tap away the plan, mail, files, people and notes.</p>
-          </div>
-        </div>
-        <div class="phones__item">
-          <div class="phone"><img src="assets/img/iphone-assistant.webp?v=27" width="804" height="1748" loading="lazy" alt="The assistant on iPhone: the question, the answer with its sources, and a suggested task with Add"></div>
-          <div class="point">
-            <h3>The assistant</h3>
-            <p>Tap the yellow button and ask — or tap the microphone and say it. What you say is written down on the iPhone; no sound leaves it. With Pro, a top-up or the start credit, and only after your yes, a small OpenAI model sets the words right as soon as you stop speaking: as text, pseudonymised first. Every answer shows its sources, and a question goes out only when you send it, pseudonymised.</p>
-          </div>
-        </div>
-      </div>
-      <div class="pad-item">
-        <div class="pad"><img src="assets/img/ipad-matter.webp?v=27" width="2360" height="1770" loading="lazy" alt="Causabee on an iPad on its side: the matters in a sidebar, Mum’s matter with what is new and the next step, and the bee in its corner"></div>
-        <div class="point">
-          <h3>On iPad, side by side</h3>
-          <p>Your matters in a sidebar, the matter in the middle as one page, and the assistant a tap away — as on the Mac, made for your fingers. Turned upright, the page takes the room and the sidebar waits behind its button.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-
-  <!-- The matter page -->
-  <section id="how" class="section">
-    <div class="wrap stack center">
-      <div class="head">
-        <p class="kicker">The matter page</p>
-        <h2 class="title">One page.<br class="br-narrow"> Everything it takes.</h2>
-        <p class="sub">What is new on top, then the next step, Causabee’s questions and the days ahead — with Plan, Mail, Files, People and Notes one tap away. Beside it, an assistant that knows the whole story.</p>
-      </div>
-      <div class="shot shot--matter live live--matter">
-        <picture>
-          <source media="(max-width: 639px)" srcset="assets/img/matter-phone.webp?v=27" width="1392" height="1547">
-          <img src="assets/img/matter-2880.webp?v=27" srcset="assets/img/matter-1440.webp?v=27 1440w, assets/img/matter-2880.webp?v=27 2880w" sizes="(min-width: 1216px) 1120px, calc(100vw - 48px)" width="2880" height="1800" loading="lazy" alt="A matter page for a family trip to Lisbon: what came in new, the next step and what is ahead, with the assistant on the right">
-        </picture>
-        
-      </div>
-      <div class="cols cols--3 cols--live">
-        <div class="point">
-          <h3>The next step</h3>
-          <p>One thing to do now, and why it can’t wait.</p>
-        </div>
-        <div class="point">
-          <h3>A summary and the brief</h3>
-          <p>Where things stand, in a few lines — and what Causabee understands of it. Correct it in your own words: yours always win.</p>
-        </div>
-        <div class="point">
-          <h3>Your notes</h3>
-          <p>What only you know, as small dated blocks — typed or spoken — in a place of their own.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Ask -->
-  <section class="section">
-    <div class="wrap split">
-      <div class="split__text">
-        <p class="kicker">The assistant</p>
-        <h2 class="title">Ask about<br class="br-wide"> a matter.</h2>
-        <p class="sub">Ask in your own words: <span class="ink">What do I need to do before Tuesday’s visit?</span> The answer comes with its sources, and a good suggestion becomes a task in one click.</p>
-        <p class="note">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>
-          <span>Your question goes out disguised, like everything else.</span>
-        </p>
-      </div>
-      <div class="ask-side">
-        <div class="ask-shot live live--ask">
-          <img src="assets/img/assistant.webp?v=27" width="888" height="970" loading="lazy" alt="The assistant answering: what do I need to do before Tuesday’s visit? Each answer has its sources, and a suggested task can be added">
-          
-        </div>
-      </div>
-    </div>
-  </section>
-
-
-  <!-- The bee in the middle -->
-  <section id="bee" class="section">
-    <div class="wrap stack">
-      <div class="head center">
-        <p class="eyebrow"><span class="beemap__mark"><svg class="bee-still" viewBox="-80 -300 4361 2900" aria-hidden="true"><path class="wl" d="M840.879 830.165C919.099 742.266 1064.5 797.594 1064.5 915.257V1953.13C1064.83 1960.84 1065 1968.59 1065 1976.37C1065 1984.16 1064.83 1991.9 1064.5 1999.61V2052.87L1059.83 2050.87C1023.6 2309.69 801.309 2508.87 532.5 2508.87C238.408 2508.87 0 2270.46 0 1976.37C0 1829.33 59.598 1696.21 155.956 1599.85L840.879 830.165Z"/><path class="wr" d="M3360.12 830.165C3281.9 742.267 3136.5 797.594 3136.5 915.257V1953.13C3136.17 1960.84 3136 1968.59 3136 1976.37C3136 1984.16 3136.17 1991.9 3136.5 1999.61V2052.87L3141.17 2050.87C3177.4 2309.69 3399.69 2508.87 3668.5 2508.87C3962.59 2508.87 4201 2270.46 4201 1976.37C4201 1829.33 4141.4 1696.21 4045.04 1599.85L3360.12 830.165Z"/><rect class="bar" style="--i:0" x="1525" y="0" width="1151" height="264" rx="112"/><rect class="bar" style="--i:1" x="1241" y="436" width="1719" height="264" rx="112"/><rect class="bar" style="--i:2" x="1241" y="872" width="1719" height="264" rx="112"/><rect class="bar" style="--i:3" x="1436" y="1308" width="1329" height="264" rx="112"/><rect class="bar" style="--i:4" x="1729.5" y="1744" width="742" height="264" rx="112"/><rect class="bar" style="--i:5" x="1925.5" y="2180" width="350" height="264" rx="112"/></svg></span>The bee in the middle</p>
-        <h2 class="title">One small bee between<br class="br-wide"> you and the AI.</h2>
-        <p class="sub">The bee fetches, reads, sorts and disguises. Your matters stay with Apple; the AI outside is sent a disguised text.</p>
-      </div>
-      <figure class="beemap" aria-label="How Causabee works: what comes in goes to the bee on your device. It reads with on-device intelligence, keeps your matters in your iCloud, and asks an external AI only through a disguise that replaces names; the names are put back on the way in.">
-        <div class="beemap__flow">
-          <div class="beemap__zone" aria-hidden="true"><span>Inside your Apple account</span></div>
-          <div class="beemap__node beemap__in">
-            <span class="beemap__kicker">From you</span>
-            <h3>What comes in</h3>
-            <p>Whatever belongs to a matter, in any form.</p>
-            <ul class="beemap__chips"><li>Mail</li><li>Files</li><li>Scans</li><li>Voice</li></ul>
-            <p>Dropped in, shared, photographed or spoken.</p>
-          </div>
-          <div class="beemap__conn beemap__conn--in"><span class="beemap__pill">takes in</span><svg class="beemap__head" viewBox="0 0 12 12" aria-hidden="true"><path d="m4 2 4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-          <div class="beemap__mid">
-            <div class="beemap__node">
-              <span class="beemap__kicker">On the device</span>
-              <h3>On-device intelligence</h3>
-              <p>Natural Language finds the names. Vision reads scans. Whisper writes down what you say, and on macOS 26 and iOS 26 Apple Intelligence sets it right. None of it leaves the device. With Pro, a small OpenAI model sets what you say right instead, as text.</p>
-            </div>
-            <div class="beemap__conn beemap__conn--v"><span class="beemap__pill">reads</span></div>
-            <div class="beemap__bee"><div><svg class="bee-still" viewBox="-80 -300 4361 2900" aria-hidden="true"><path class="wl" d="M840.879 830.165C919.099 742.266 1064.5 797.594 1064.5 915.257V1953.13C1064.83 1960.84 1065 1968.59 1065 1976.37C1065 1984.16 1064.83 1991.9 1064.5 1999.61V2052.87L1059.83 2050.87C1023.6 2309.69 801.309 2508.87 532.5 2508.87C238.408 2508.87 0 2270.46 0 1976.37C0 1829.33 59.598 1696.21 155.956 1599.85L840.879 830.165Z"/><path class="wr" d="M3360.12 830.165C3281.9 742.267 3136.5 797.594 3136.5 915.257V1953.13C3136.17 1960.84 3136 1968.59 3136 1976.37C3136 1984.16 3136.17 1991.9 3136.5 1999.61V2052.87L3141.17 2050.87C3177.4 2309.69 3399.69 2508.87 3668.5 2508.87C3962.59 2508.87 4201 2270.46 4201 1976.37C4201 1829.33 4141.4 1696.21 4045.04 1599.85L3360.12 830.165Z"/><rect class="bar" style="--i:0" x="1525" y="0" width="1151" height="264" rx="112"/><rect class="bar" style="--i:1" x="1241" y="436" width="1719" height="264" rx="112"/><rect class="bar" style="--i:2" x="1241" y="872" width="1719" height="264" rx="112"/><rect class="bar" style="--i:3" x="1436" y="1308" width="1329" height="264" rx="112"/><rect class="bar" style="--i:4" x="1729.5" y="1744" width="742" height="264" rx="112"/><rect class="bar" style="--i:5" x="1925.5" y="2180" width="350" height="264" rx="112"/></svg><span>The bee</span></div></div>
-            <div class="beemap__conn beemap__conn--v"><span class="beemap__pill">keeps in sync</span></div>
-            <div class="beemap__node">
-              <span class="beemap__kicker">In your iCloud</span>
-              <h3>iCloud</h3>
-              <p>Your matters sync through a private CloudKit database. iCloud Drive holds a folder for each matter, and the Keychain keeps passwords and keys.</p>
+          <div class="sec">First, this</div>
+          <div class="next">
+            <img class="paper" src="assets/paper/heart.webp" alt="">
+            <div>
+              <div class="lbl">NEXT</div>
+              <div class="t">Sign the care service contract and send it back</div>
+              <div class="s">Care for Mum · by Friday</div>
+              <div class="acts"><span class="pill pill--ink">Done</span><span class="pill pill--quiet">✎ Write</span></div>
             </div>
           </div>
-          <div class="beemap__out">
-            <div class="beemap__conn beemap__conn--out"><span class="beemap__pill">disguises and sends</span><svg class="beemap__head" viewBox="0 0 12 12" aria-hidden="true"><path d="m4 2 4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-            <div class="beemap__conn beemap__conn--back"><svg class="beemap__head" viewBox="0 0 12 12" aria-hidden="true"><path d="m4 2 4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="beemap__pill beemap__pill--light">puts the names back</span></div>
-            <p class="beemap__note">Real names stay on this side.</p>
-          </div>
-          <div class="beemap__gate"><span class="beemap__kicker">The gate</span><strong>Disguise</strong></div>
-          <div class="beemap__node beemap__ai">
-            <span class="beemap__kicker">Outside Apple</span>
-            <h3>External AI</h3>
-            <p>A more capable model does the hard thinking: which matter this belongs to, what it means, what to do next.</p>
-            <ul class="beemap__chips"><li>OpenAI GPT-6.1 Sol</li><li>GPT-6.1 Terra</li><li>GPT-6 Luna</li><li>with Causabee Pro</li></ul>
-            <span class="beemap__kicker beemap__kicker--honey">What it is sent</span>
-            <code>[Person A] · [Company B] · [Street 1]</code>
+          <div class="sec">Since yesterday</div>
+          <div class="item"><img class="paper" src="assets/paper/house.webp" alt=""><div><div class="t">The plumber comes on Monday at 8. I put it in the week.</div><span class="src">Screenshot of a chat</span></div></div>
+          <div class="item"><img class="paper" src="assets/paper/car.webp" alt=""><div><div class="t">The car is due for inspection in January. I added a step.</div><span class="src">Photo</span></div></div>
+          <div class="item"><img class="paper" src="assets/paper/suitcase.webp" alt=""><div><div class="t">The flight to Lisbon leaves at 9:40 now.</div><span class="src">Mail</span></div></div>
+          <div class="sec">The next days</div>
+          <div class="week">
+            <div class="today">Tue<b>15</b></div><div>Wed<b>16</b></div><div>Thu<b>17</b><i></i></div><div>Fri<b>18</b><i></i></div><div>Sat<b>19</b></div><div>Sun<b>20</b></div><div>Mon<b>21</b><i></i></div>
           </div>
         </div>
-        <ol class="beemap__jobs">
-          <li><span>01</span><h3>Fetches</h3><p>It gets the mail you labelled and offers new mail from people already in your matters.</p></li>
-          <li><span>02</span><h3>Reads</h3><p>It reads mail, letters, screenshots and speech: the words on your device, what they mean with Pro, disguised.</p></li>
-          <li><span>03</span><h3>Sorts</h3><p>It puts each thing in its matter and suggests the next step. You decide.</p></li>
-          <li class="is-honey"><span>04</span><h3>Disguises</h3><p>Before anything goes to the AI, names, addresses and numbers become placeholders.</p></li>
-          <li><span>05</span><h3>Keeps</h3><p>It puts the names back and files everything in your own iCloud. Nobody else sees it.</p></li>
-        </ol>
-      </figure>
-      <div class="beeidea">
-        <div class="beeidea__text">
-          <span class="beemap__kicker">The idea</span>
-          <h3>A little help that knows what to keep to itself.</h3>
-          <p>The bee runs the errands between you, Apple and the AI. It is the only one that sees both sides, and it lives on your device.</p>
-        </div>
-        <dl class="beeidea__facts">
-          <div><dt>5</dt><dd>jobs, one helper</dd></div>
-          <div><dt>3</dt><dd>places it keeps things</dd></div>
-          <div class="is-honey"><dt>1</dt><dd>gate to the outside</dd></div>
-        </dl>
       </div>
     </div>
   </section>
 
-  <!-- Get Causabee — the App Store for iPhone, iPad and Mac (the Mac's store day: 24 Nov 2026). The id stays for old links. -->
-  <section id="download" class="wrap download center">
-    <img class="app-icon" src="assets/icon.svg" alt="" width="104" height="104" loading="lazy">
-    <div class="head">
-      <h2 class="download__name">Causabee</h2>
-      <p class="lead">Be organized. Be private.</p>
+  <!-- 3 · Every matter knows where it stands -->
+  <section class="value value--flip">
+    <div class="wrap">
+      <div class="words">
+        <span class="kicker">Every matter</span>
+        <h2 class="h2">Where it stands,<br><em>in ten seconds.</em></h2>
+        <p class="lead">Open a matter and see what it is about, what comes next, who is in it and what you are waiting for. Every line knows where it came from.</p>
+        <p class="moment">A matter, opened on the way to the appointment.</p>
+      </div>
+      <div class="stage stage--honey">
+        <div class="card dossier">
+          <div class="matterhead"><img class="paper" src="assets/paper/heart.webp" alt=""><div><b>Care for Mum</b><span class="small">after her fall · since 2 November</span></div></div>
+          <p class="stands"><span class="lbl">Where it stands</span>The care level is applied for; the assessor comes on Friday at 10. Until then, the care diary needs two more weeks.</p>
+          <span class="grp">This week</span>
+          <div class="step"><span class="box"></span><span>Be at Mum’s flat for the assessor<span class="when">Fri, 18 Dec, 10:00 · with Linus</span></span></div>
+          <div class="step"><span class="box"></span><span>Send the care diary to the care service<span class="when late">Was due Wed, 16 Dec</span></span></div>
+          <span class="grp">Came in</span>
+          <div class="line"><span class="src">Letter, scanned</span><span class="src">Screenshot</span><span class="src">You said</span><span class="src">Photo</span><span class="src">Mail</span></div>
+          <span class="grp">People</span>
+          <div class="people">
+            <div class="person">Ms Halvorsen<span class="small">Assessor, care fund</span><div class="acts"><span class="pill pill--quiet">Call</span><span class="pill pill--quiet">Write</span></div></div>
+            <div class="person">Linus<span class="small">Your brother</span><div class="acts"><span class="pill pill--quiet">Call</span><span class="pill pill--quiet">Write</span></div></div>
+          </div>
+        </div>
+      </div>
     </div>
-    <div class="download__actions">
-      <a class="store-badge" href="https://apps.apple.com/de/app/causabee/id6818618591"><img src="assets/app-store-badge.svg" alt="Download on the App Store" width="150" height="50"></a>
-      <p class="fine">In the App Store for iPhone, iPad and Mac. One purchase counts on all your devices with the same Apple Account.</p>
-      <p class="fine">Free · Requires macOS Sequoia 15 or later; without Pro, Apple’s model needs macOS 26</p>
-      <p class="fine">Installed Beta 133 from this site? It won’t be updated. Take Causabee from the App Store and use that one.</p>
+  </section>
+
+  <!-- 4 · It tells you what it changed -->
+  <section class="value">
+    <div class="wrap">
+      <div class="words">
+        <span class="kicker">You stay in charge</span>
+        <h2 class="h2">It says what it changed.<br><em>One tap takes it back.</em></h2>
+        <p class="lead">When the bee adds a step or moves a date, it tells you why, in two sentences. Not right? Undo, and it is as it was. No checking everything yourself.</p>
+        <p class="moment">A new step appears, the bee says why, and Undo is right there.</p>
+      </div>
+      <div class="stage stage--sand">
+        <div class="card changed">
+          <div class="matterhead"><img class="paper" src="assets/paper/car.webp" alt=""><div><b>The car</b><span class="small">inspection and insurance</span></div></div>
+          <div class="step"><span class="box"></span><span>Pay the insurance for next year<span class="when">by 31 Dec</span></span></div>
+          <div class="fresh"><div class="step"><span class="box"></span><span>Book the garage for the inspection<span class="when">in December · new</span></span></div></div>
+          <div class="step is-done"><span class="box done"></span><span>Winter tyres on<span class="when">done</span></span></div>
+          <div class="why"><div><div class="who">Why</div>Your photo of the sticker says the inspection is due in January. Garages fill up before Christmas.</div><span class="pill pill--quiet">↺ Undo</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5 · Ask, or just say it -->
+  <section class="value value--flip">
+    <div class="wrap">
+      <div class="words">
+        <span class="kicker">Ask, or tell</span>
+        <h2 class="h2">Just ask.<br><em>Or just say it.</em></h2>
+        <p class="lead">Ask about one matter or all of them. Or tell the bee what happened, in your own words, and the matter follows. No forms.</p>
+        <p class="moment">“What is coming up this week?”, asked at the bus stop.</p>
+      </div>
+      <div class="stage stage--honey">
+        <div class="card chat">
+          <div class="bubble">What is coming up this week?</div>
+          <div class="answer">
+            <p>Two things, both on Friday. The assessor visits Mum at 10, and the parking permit for the move must be in.</p>
+            <p>The care diary is two days late. Shall I remind Linus?</p>
+          </div>
+          <div class="from"><span class="small">From</span><span class="m"><img src="assets/paper/heart.webp" alt="">Care for Mum</span><span class="m"><img src="assets/paper/house.webp" alt="">Moving to Linden Street</span></div>
+          <div class="field">Ask or tell the bee …<span class="mic"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5a · The web, when the matter does not know -->
+  <section class="value">
+    <div class="wrap">
+      <div class="words">
+        <span class="kicker">On the web, too</span>
+        <h2 class="h2">Not in the matter?<br><em>It looks on the web.</em></h2>
+        <p class="lead">Only when you ask something, and only once you have allowed it. A few search words go out, never your matter. The search words and the sources stand under the answer.</p>
+        <p class="moment">A question about the inspection, answered with sources to read.</p>
+      </div>
+      <div class="stage stage--sand">
+        <div class="card chat">
+          <div class="bubble">What happens if the inspection is a month late?</div>
+          <div class="answer"><p>In Germany, up to two months late usually costs nothing. After that it gets more expensive, month by month.</p></div>
+          <div class="from websaid"><span class="small">Searched the web: “car inspection overdue fine Germany”</span><span class="m">Source 1</span><span class="m">Source 2</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5a2 · It thinks ahead -->
+  <section class="value value--flip">
+    <div class="wrap">
+      <div class="words">
+        <span class="kicker">A step ahead</span>
+        <h2 class="h2">It thinks ahead.<br><em>And asks before time runs short.</em></h2>
+        <p class="lead">Once a week, and the day before an appointment, the bee goes through your open matters. If it needs a decision from you, it asks you, at most one question about a matter. Nothing changes before your answer.</p>
+        <p class="moment">Thursday, the day before the assessment.</p>
+      </div>
+      <div class="stage stage--honey">
+        <div class="card oneq">
+          <div class="matterhead"><img class="paper" src="assets/paper/heart.webp" alt=""><div><b>Care for Mum</b><span class="small">Assessment tomorrow, 10:00</span></div></div>
+          <span class="lbl">One question</span>
+          <p class="q">Who gets the doctor’s letters ready for tomorrow?</p>
+          <p class="small">The assessor wants to see them, and there is no step for it yet.</p>
+          <div class="step"><span class="box"></span><span>I do it this evening.</span></div>
+          <div class="step"><span class="box"></span><span>Linus brings them.</span></div>
+          <div class="field">Or in your own words</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5b · Only what you hand over -->
+  <section class="value">
+    <div class="wrap">
+      <div class="words">
+        <span class="kicker">Only what you choose</span>
+        <h2 class="h2">It reads what you hand it.<br><em>Nothing else.</em></h2>
+        <p class="lead">Many assistants want to connect to everything and read it all. Causabee does not. The bee reads only what you give it: a screenshot you share, a photo, a file, a mail you label, a few words. Your photos and your chats stay closed. If you connect a mail account, your device also spots recent mail with people in your matters, and asks you before the bee reads it.</p>
+        <p class="moment">One week’s hand-over, and everything the bee never opened.</p>
+      </div>
+      <div class="stage stage--sand">
+        <div class="card chosen">
+          <span class="small">What the bee read this week</span>
+          <div class="given"><img src="assets/paper/phone.webp" alt=""><div><b>Screenshot of Linus’s chat</b><span>You shared it</span></div></div>
+          <div class="given"><img src="assets/paper/camera.webp" alt=""><div><b>Photo of the car’s sticker</b><span>You took it</span></div></div>
+          <div class="given"><img src="assets/paper/envelope.webp" alt=""><div><b>Mail from the care fund</b><span>You labelled it</span></div></div>
+          <span class="small closedhead">Never opened</span>
+          <ul class="closed"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2.5"/><path d="M8.5 11V8a3.5 3.5 0 0 1 7 0v3"/></svg>The rest of your inbox</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2.5"/><path d="M8.5 11V8a3.5 3.5 0 0 1 7 0v3"/></svg>Your photo library</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2.5"/><path d="M8.5 11V8a3.5 3.5 0 0 1 7 0v3"/></svg>Your chats</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2.5"/><path d="M8.5 11V8a3.5 3.5 0 0 1 7 0v3"/></svg>Your files</li></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5c · Your own AI, through Causabee -->
+  <section class="value value--flip ownai" id="own-ai">
+    <div class="wrap">
+      <div class="words">
+        <span class="kicker">Your own AI</span>
+        <h2 class="h2">Need to go deeper?<br><em>Bring your own AI.</em></h2>
+        <p class="lead">Causabee already does a lot on its own. For a long contract or a tricky letter, ask Claude or ChatGPT on your Mac. With your own plan there, it has much more room to think. Causabee is the gate: the names on your list and protected numbers stay behind.</p>
+        <p class="moment">A rental contract, read clause by clause, without your names. <a class="more" href="help.html#own-ai">How to connect it<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a></p>
+      </div>
+      <div class="stage stage--honey">
+        <div class="card chat">
+          <span class="small">In Claude or ChatGPT, on your Mac</span>
+          <div class="bubble">What is my notice period in the rental contract?</div>
+          <div class="answer">
+            <p>Three months, in writing. <span class="tag">Person 1</span> and <span class="tag">Person 2</span> both sign.</p>
+            <p>To leave at the end of April, it must reach the landlord by 31 January.</p>
+          </div>
+          <div class="from"><span class="small">Through</span><span class="m"><img src="assets/paper/bee.webp" alt="">Causabee</span><span class="small">names and numbers hidden</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6 · Private -->
+  <section id="private" class="private">
+    <div class="wrap">
+      <div class="top">
+        <div>
+          <span class="kicker">And private</span>
+          <h2 class="h2">Numbers stay here.<br><em>Names, if you like.</em></h2>
+        </div>
+        <p class="lead">Before anything goes to the AI, your device takes out bank, insurance and tax numbers, birth dates next to a word like “born”, phone numbers and e-mail addresses, and every name you hide. Then, only after your yes, Mistral AI, a French company, reads the rest. The answer comes back, and your device puts it all back in.</p>
+      </div>
+
+      <div class="pair">
+        <div class="letter" aria-label="A letter as it reaches you">
+          <div class="from">Care fund · letter</div>
+          Dear <span class="hi">Mrs Amsel</span>,<br>
+          your share of the hospital stay is €140.00. Please transfer it by 30 December to <span class="hi">DE89 3704 0044 0532 0130 00</span>.
+          Insurance no. <span class="hi">A123456780</span>, born <span class="hi">12.03.1941</span>. Questions: <span class="hi">s.becker@carefund-north.de</span>
+          <div class="ln" style="width:92%"></div><div class="ln" style="width:64%"></div>
+        </div>
+        <div class="gate" aria-hidden="true"><svg class="bee"><use href="#bee"/></svg><span class="line"></span></div>
+        <div class="out" aria-label="What leaves your phone">
+          <div class="k">What leaves your phone</div>
+          <p>Dear <span class="tag">Person 1</span>, your share of the hospital stay is €140.00. Please transfer it by 30 December to <span class="tag">IBAN 1</span>.</p>
+          <p>Insurance no. <span class="tag">KVNR 1</span>, born <span class="tag">BIRTHDATE 1</span>. Questions: <span class="tag">E-Mail 1</span></p>
+          <div class="foot"><svg viewBox="0 0 24 24" fill="none" stroke="#FADA96" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>“Amsel” is on your list of hidden names. Read by Mistral AI after your yes, never for training.</div>
+        </div>
+      </div>
+
+      <div class="promises">
+        <div class="promise"><h3>Nothing before your yes.</h3><p>Causabee asks first. Until you say yes, nothing leaves your device for an AI.</p></div>
+        <div class="promise"><h3>Your matters stay with you.</h3><p>They live on your devices and in your own iCloud. Causabee’s server only passes the text on and keeps none of it.</p></div>
+        <div class="promise"><h3>No account, no name.</h3><p>No sign-up. Your credits belong to your Apple Account and a random id the app makes itself.</p></div>
+      </div>
+      <p class="asitis">Said as it is: Mistral keeps what it reads for up to 30 days to check for misuse. Names you do not hide go as written. What is written by hand in a picture can slip through. On the Mac, your own AI app can read your matters too, only if you turn it on: words only, hidden the same way, and kept by that app’s company as your account there says. <a href="privacy.html">The privacy policy says it in full.</a></p>
+    </div>
+  </section>
+
+  <!-- 7 · Pay for what it does. Everywhere you are. -->
+  <section id="price" class="value price">
+    <div class="wrap">
+      <div class="words">
+        <span class="kicker">Price</span>
+        <h2 class="h2">Pay for what it does.<br><em>Not for time.</em></h2>
+        <p class="lead">No subscription. Credits come in packs of 2,500, bought when you like. A gift of 1,250 comes once for each Apple Account. When the credits are used up, nothing goes to the AI, and what comes in is kept; the bee catches up after the next pack. As many matters as you like.</p>
+        <p class="moment">The same matters on iPhone, iPad and Mac, through your own iCloud.</p>
+      </div>
+      <div class="stage stage--sand">
+        <div class="jar">
+          <div class="row"><span class="kicker">Credits</span><span class="pill pill--ink">Buy a pack</span></div>
+          <div class="meter"><i></i></div>
+          <div class="row"><span class="big">780</span><span class="small">The last piece of work used 6.</span></div>
+        </div>
+        <div class="everywhere" aria-label="The same matter on iPhone, iPad and Mac">
+          <div class="tile"><img src="assets/paper/heart.webp" alt=""><b>Care for Mum</b></div>
+          <ul><li>iPhone</li><li>iPad</li><li>Mac</li></ul>
+          <span class="small">In your own iCloud</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Download -->
+  <section id="download" class="end">
+    <div class="wrap">
+      <img class="icon" src="assets/app-icon.webp" width="140" height="140" alt="The Causabee app icon">
+      <h2 class="display">Be organized.<br><em>Be private.</em></h2>
+      <div class="cta"><a class="store" href="https://apps.apple.com/de/app/causabee/id6818618591"><img src="assets/app-store-badge.svg" alt="Download on the App Store" width="162" height="54"></a></div>
+      <p class="fine">For iPhone, iPad and Mac · Credits in packs · No subscription · Requires iOS 26, iPadOS 26 or macOS 15 and later</p>
     </div>
   </section>
 
 </main>
 
-<footer class="wrap footer">
-  <span>© 2026 Causabee</span>
-  <nav aria-label="Footer">
-    <a href="privacy.html">Privacy</a>
-    <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of use</a>
-    <a href="support.html">Support</a>
-    <a href="imprint.html">Imprint</a>
-  </nav>
-  <nav class="langswitch" aria-label="Language">
-    <a href="de/" lang="de">Deutsch</a>
-    <a href="./" lang="en" aria-current="page">English</a>
-  </nav>
+<footer class="footer">
+  <div class="wrap">
+    <span>© 2026 Causabee</span>
+    <nav aria-label="Footer">
+      <a href="help.html">How to</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of use</a>
+      <a href="support.html">Support</a>
+      <a href="imprint.html">Imprint</a>
+    </nav>
+    <nav class="langswitch" aria-label="Language">
+      <a href="de/" lang="de">Deutsch</a>
+      <a href="./" lang="en" aria-current="page">English</a>
+    </nav>
+  </div>
 </footer>
 </body>
 </html>
